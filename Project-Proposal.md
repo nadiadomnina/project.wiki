@@ -1,0 +1,51 @@
+**Project Code Name**     
+Ingredients of Happiness    
+
+**Working Title**   
+Investigating possible causes of happiness and lack of happiness around the world
+
+**Team Member Names**    
+Nadia Domnina  
+Vinay Patel   
+Hanna Song    
+Vincent Vo    
+
+**Affiliation**  
+Info 201: Technical Foundation of Informatics,      
+The Information School,       
+University of Washington,    
+Autumn 2019    
+
+**What is the problem?**  
+People are unhappy sometimes. What factors link together people and countries with similar happiness levels?
+
+**Why does it matter?**  
+Provide a possible explanation for what causes some people to be happier than others. This research could give governments an insight into how to improve the happiness of their people or give people insights about where else in the world they might be happier.
+
+**How will it be addressed?**  
+We will research  different country characteristics and compare these factors to the happiness rank of each country.
+
+**Research question**  
+What effect do different country characteristics have on people’s happiness?
+
+**Possible data sets**  
+Happy_scale + characteristics:   
+https://libguides.geneseo.edu/c.php?g=67454&p=434785  
+More characteristics:   
+https://www.kaggle.com/sudalairajkumar/undata-country-profiles  
+
+**Info visualizations**   
+1. A map of the world with the happiest countries being the brightest. 
+2. A map of the world with the countries with the highest value of most linked characteristic to happiness being the brightest. 
+
+**Teamwork commitments**.     
+Monday 4:30   
+Wednesday 4:30 
+
+**Project Questions/Comments** 
+
+
+**References** 
+
+
+
