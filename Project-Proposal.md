@@ -16,8 +16,14 @@ The Information School,
 University of Washington,    
 Autumn 2019    
 
+**Problem Situation**
+ Who are the stakeholders? The general population of the world / any individual interested in the happiness scale
+ What is the setting of the problem? the world
+ What values and tensions are in play? All the important country characteristics 
+ What policy and ethic elements may exist?  
+
 **What is the problem?**  
-dfd People are unhappy sometimes. What factors link together people and countries with similar happiness levels?
+People are unhappy sometimes. What factors link together people and countries with similar happiness levels?
 
 **Why does it matter?**  
 Provide a possible explanation for what causes some people to be happier than others. This research could give governments an insight into how to improve the happiness of their people or give people insights about where else in the world they might be happier.
