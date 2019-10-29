@@ -47,6 +47,7 @@ Link:https://www.kaggle.com/sudalairajkumar/undata-country-profiles
 **Info visualizations**   
 1. A map of the world with the happiest countries being the brightest. 
 2. A map of the world with the countries with the highest value of most linked characteristic to happiness being the brightest. 
+3. Many scatter plots of different characteristics against the happiness score along with a general trendline.
 
 **Teamwork commitments**.     
 Monday 4:30   
