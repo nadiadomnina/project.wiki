@@ -30,7 +30,7 @@ What effect do different country characteristics have on people’s happiness?
 
 **Possible data sets**  
 Happy_scale + characteristics:   
-https://www.kaggle.com/unsdsn/world-happiness#2017.csv
+https://www.kaggle.com/unsdsn/world-happiness#2017.csv  
 More characteristics:   
 https://www.kaggle.com/sudalairajkumar/undata-country-profiles  
 
