@@ -35,10 +35,17 @@ We will research  different country characteristics and compare these factors to
 What effect do different country characteristics have on people’s happiness?
 
 **Possible data sets**  
-Happy_scale + characteristics:   
-https://www.kaggle.com/unsdsn/world-happiness#2017.csv  
-More characteristics:   
-https://www.kaggle.com/sudalairajkumar/undata-country-profiles  
+Name: World Happiness Report.      
+Description: This dataset shows the happiness rank and scores of 155 countries along with many columns describing the numerical characteristics of those countries across three years(2015, 2016, 2017). For example GDP, family size, government satisfaction, etc.   
+Number of observations: 155.      
+Number of attributes: 12 columns.    
+Link:https://www.kaggle.com/unsdsn/world-happiness#2017.csv    
+
+Name: Country Statistics - UNData   
+Description: This dataset shows more characteristics of different countries. We will be able to combine the above dataset with this one to only see the countries that we have a happiness score for. By adding this dataset we will have more characteristics to examine.  
+Number of observations: 229       
+Number of attributes: 50 columns.   
+Link:https://www.kaggle.com/sudalairajkumar/undata-country-profiles    
 
 **Info visualizations**   
 1. A map of the world with the happiest countries being the brightest. 
