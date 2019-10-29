@@ -17,10 +17,8 @@ University of Washington,
 Autumn 2019    
 
 **Problem Situation**
- Who are the stakeholders? The general population of the world / any individual interested in the happiness scale.  
- What is the setting of the problem? The world.  
- What values and tensions are in play? All the important country characteristics.    
- What policy and ethic elements may exist?      
+The general population of the world or any individual interested in the happiness scale are the stakeholders. The values and tensions included in this research are all the important country characteristics in play that help determine the happiness score of a single country.
+ 
 
 **What is the problem?**  
 People are unhappy sometimes. What factors link together people and countries with similar happiness levels?
