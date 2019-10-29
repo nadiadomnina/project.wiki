@@ -18,7 +18,7 @@ Autumn 2019
 
 **Problem Situation**
  Who are the stakeholders? The general population of the world / any individual interested in the happiness scale.  
- What is the setting of the problem? the world.  
+ What is the setting of the problem? The world.  
  What values and tensions are in play? All the important country characteristics.    
  What policy and ethic elements may exist?      
 
