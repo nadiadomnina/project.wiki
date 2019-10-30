@@ -17,16 +17,16 @@ University of Washington,
 Autumn 2019    
 
 **Problem Situation**.  
-The general population of the world or any individual interested in the happiness scale are the stakeholders. The values and tensions included in this research are all the important country characteristics in play that help determine the happiness score of a single country.
+The general population of the world or any individual interested in the happiness scale are the stakeholders of our problem. The values and tensions included in this research are all the important country characteristics in play that help determine the happiness score of a single country. Since our situation is determining levels of happiness, there is not necessarily a policy element that exists, but there could be ethic elements such as how happiness is calculated and what determines who is happy. 
  
 **What is the problem?**  
-The problem is that happiness levels around the world are drastically different. We will research which specific factors link together countries (and thus people) with similar happiness levels. 
+As a group, we identified the fact that all countries have different levels of happiness. We also deduced that happiness is caused by a plethora of different things. The problem that our group would like to understand is how, why, and what contributes to different happiness levels all around the world. We will research which specific factors link together countries (and thus people) with similar happiness levels.
 
 **Why does it matter?**  
-Provide a possible explanation for what causes some people to be happier than others. This research could give governments an insight into how to improve the happiness of their people or give people insights about where else in the world they might be happier.
+This study matters because we want to be able to provide a possible explanation for what causes some people to be happier than others. We want to know if there is just one reason of many. This research could give governments an insight into how to improve the happiness of their people or give people insights about where else in the world they might be happier.
 
 **How will it be addressed?**  
-We will research  different country characteristics and compare these factors to the happiness rank of each country.
+We will address our problem situation by researching different country characteristics and comparing these factors to the happiness rank of each country. We will group certain countries with similar countries statistics such as GDP, population, and life expectancy and create new ways to visualize what it means to be happy. We will be taking into account data from multiple years in order to best organize our results.
 
 **Research question**  
 What effect do different country characteristics have on people’s happiness?
