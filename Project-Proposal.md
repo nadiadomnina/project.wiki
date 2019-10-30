@@ -30,6 +30,7 @@ We will address our problem situation by researching different country character
 
 **Research question**  
 What effect do different country characteristics have on people’s happiness?
+Is country happiness calculated based on the same characteristics as other countries, or does each country have a different set of characteristics leading to its happiness?
 
 **Possible data sets**  
 Name: World Happiness Report.      
