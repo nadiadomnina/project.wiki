@@ -58,6 +58,10 @@ Wednesday 4:30
 
 
 **References** 
+//Articles
+(n.d.). Retrieved from https://www.msn.com/en-us/travel/tripideas/ranked-the-30-countries-where-expats-are-happiest/ss-AAIyegX.
 
+Hills, T., Seresinhe, C. I., Sgroi, D., & Proto, E. (2019, October 17). What the last 200 years of human history tells us about finding happiness. Retrieved from https://qz.com/1730114/200-years-of-history-show-us-how-to-measure-happiness/.
 
+//Data Set
 
