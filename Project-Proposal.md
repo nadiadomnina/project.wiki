@@ -59,12 +59,14 @@ Wednesday 4:30
 
 **References** 
 
-Articles
+Articles:
+
 (n.d.). Ranked the 30 countries where expats are happiest. Retrieved from https://www.msn.com/en-us/travel/tripideas/ranked-the-30-countries-where-expats-are-happiest/ss-AAIyegX.
 
 Hills, T., Seresinhe, C. I., Sgroi, D., & Proto, E. (2019, October 17). What the last 200 years of human history tells us about finding happiness. Retrieved from https://qz.com/1730114/200-years-of-history-show-us-how-to-measure-happiness/.
 
-Data Set
+Data Set:
+
 Sustainable Development Solutions Network. (2017, June 14). World Happiness Report. Retrieved from https://www.kaggle.com/unsdsn/world-happiness#2017.csv.
 
 Srk. (2018, March 1). Country Statistics - UNData. Retrieved from https://www.kaggle.com/sudalairajkumar/undata-country-profiles.
