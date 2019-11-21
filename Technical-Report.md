@@ -5,9 +5,9 @@ Ingredients of Happiness
 Investigating possible causes of happiness and lack of happiness around the world
 
 **Team Member Names:**  
-Nadia Domnina
-Vinay Patel
-Hanna Song
+Nadia Domnina  
+Vinay Patel  
+Hanna Song  
 Vincent Vo
 
 **Affiliation:**  
