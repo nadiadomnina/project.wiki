@@ -78,54 +78,19 @@ Srk. (2018, March 1). Country Statistics - UNData. Retrieved from https://www.ka
 
 **Appendix 1: Data Dictionary**  
 
-Variable Name
-Description
-Data Type
-Measurement Type
-Country
-Refers to 1 of the 155 countries in the data set
-Discrete
-Nominal
-Happiness.Score
-A metric measured in 2016 by asking the sampled people the question: "How would you rate your happiness on a scale of 0 to 10 where 10 is the happiest"
-Continuous
-Interval
-Happiness.Rank
-A numeric rank based on the happiness score
-Discrete
-Ordinal
-Freedom
-How much freedom those individuals/that country has
-Continuous
-Ratio
-Trust..Government.Corruption.
-A value used to represent the amount of trust a country has in its government
-Continuous
-Ratio
-Economy..GDP.per.Capita.
-The GDP per capita for each country
-Continuous
-Ratio
-Health..Life.Expectancy.
-The expected life expectancy for individuals in a particular country
-Continuous
-Ratio
-Unemployment....of.labour.force.
-The percentage of those unemployed in the labour force of a country
-Continuous
-Ratio
-Employment..Agriculture....of.employed.
-The percentage those employed in agriculture
-Continuous
-Ratio
-Employment..Industry....of.employed.
-The percentage those employed in industry
-Continuous
-Ratio
-Employment..Services....of.employed.
-The percentage those employed in services
-Continuous
-Ratio
+| Variable Name | Description | Data Type | Measurement Type |
+| ------------- |-------------|-------------| ------------- |
+| Country | Refers to 1 of the 155 countries in the data set | Discrete | Nominal |
+| Happiness.Score | A metric measured in 2016 by asking the sampled people the question: "How would you rate your happiness on a scale of 0 to 10 where 10 is the happiest" | Continuous | Interval |
+| Happiness.Rank | A numeric rank based on the happiness score | Discrete | Ordinal |
+| Freedom | How much freedom those individuals/that country has | Continuous | Ratio |
+| Trust..Government.Corruption. | A value used to represent the amount of trust a country has in its government | Continuous | Ratio |
+| Economy..GDP.per.Capita. | The GDP per capita for each country | Continuous | Ratio |
+| Health..Life.Expectancy. | The expected life expectancy for individuals in a particular country | Continuous | Ratio |
+| Unemployment....of.labour.force. | The percentage of those unemployed in the labour force of a country | Continuous | Ratio |
+| Employment..Agriculture....of.employed. | The percentage those employed in agriculture | Continuous | Ratio |
+| Employment..Industry....of.employed. | The percentage those employed in industry | Continuous | Ratio
+| Employment..Services....of.employed. | The percentage those employed in services | Continuous | Ratio
 
 **Appendix 2: Reflections**  
 Nadia: It’s been really interesting to learn how to make interactive websites. I’ve always wondered how exactly pushing a button causes a new page to open, and learning Shiny really gives a good foundation to understanding the process. However, it’s still a shortcut- how would you do it without shiny? What programs can you use? I would like to learn that as well. What I would do differently is from the very start of the project figuring out what elements are going to be repeated so that instead of copying and pasting the code multiple times I could have a function to do the work for me. Overall splitting up the work between team members once a week and coming together the following week is really effective to getting things done as a team! The process has been pretty positive and non stress inducing.
