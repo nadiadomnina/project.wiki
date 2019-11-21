@@ -11,9 +11,9 @@ Hanna Song
 Vincent Vo
 
 **Affiliation:**  
-Info 201: Technical Foundation of Informatics,
-The Information School,
-University of Washington,
+Info 201: Technical Foundation of Informatics,  
+The Information School,  
+University of Washington,  
 Autumn 2019
 
 **Problem Situation:**  
